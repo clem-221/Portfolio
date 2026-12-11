@@ -107,7 +107,7 @@ const AboutMe = () => {
                 </p>
                 <p>
                     Je recherche un stage de 14 à 16 semaines en développement web full stack, dès le 08 mars 2027,
-                    pour travailler sur des projets concrets et progresser auprès d'une équipe.
+                    pour travailler sur des projets concrets et progresser auprès d'une équipe expérimentée.
                 </p>
             </div>
 

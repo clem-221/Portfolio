@@ -24,8 +24,8 @@ const Contact = () => {
 
       <div className="flex flex-col items-center gap-6 mt-10 text-center">
         <p className="text-lg md:text-xl max-w-xl">
-          Je recherche un stage en développement web full stack, disponible dès le 08 mars 2027.
-          N'hésitez pas à m'écrire pour échanger sur mon profil et mes projets.
+          Je suis disponible dès le 08 mars 2027 pour un stage dans le développement web.
+          N'hésitez pas à m'écrire pour échanger sur mon profil, mes projets et aussi vos besoins.
         </p>
 
         <p className="font-mono text-base md:text-lg select-all break-all">{EMAIL}</p>
